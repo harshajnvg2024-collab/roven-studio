@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="Harsha Patel"><meta name="robots" content="noindex,nofollow"><meta name="description" content="ROVEN — a fashion storefront concept by Harsha Patel. Explore the Autumn Edit."><title>ROVEN — The Autumn Edit</title>
+<link rel="stylesheet" href="style.css"><script defer src="shop.js"></script></head>
+<body>
+<header><nav><button data-group="All">New In</button><button data-group="Women">Women</button><button data-group="Men">Men</button></nav>
+<button class="mobile" data-do="menu" aria-label="Menu"></button>
+<a class="logo" href="#">ROVEN</a>
+<div class="tools"><button data-do="search" aria-label="Search"></button><button data-do="saved" aria-label="Wishlist"></button><button data-do="bag" aria-label="Shopping bag"><span id="count">0</span></button></div></header>
+<main><section class="hero">
+<img src="cover.webp" alt="Model wearing the espresso leather bomber in afternoon sunlight" fetchpriority="high">
+<div class="copy"><small>Autumn / Winter 2026</small><h1>Autumn <i>Edit</i></h1><button class="cta" data-group="All">Shop collection</button></div>
+<button class="look" data-item="0"><b>＋</b> Shop the look</button>
+</section>
+<section id="shop"><div class="row"><h2>New In</h2><div class="filters"><button data-group="All">All</button><button data-group="Women">Women</button><button data-group="Men">Men</button></div></div>
+<div id="grid"></div></section></main>
+<footer><a class="logo" href="#">ROVEN</a><button data-do="about">Our studio</button><button data-do="delivery">Shipping & returns</button><span>India / INR ₹</span><span>Created by Harsha Patel</span></footer>
+<dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><button aria-label="Close" data-do="close">×</button></div><div id="body"></div></dialog>
+</body></html>
